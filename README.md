@@ -1,5 +1,7 @@
 # nonprofit-policy-control
 
+[![ci](https://github.com/andrew-myers-collab/nonprofit-policy-control/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/nonprofit-policy-control/actions/workflows/ci.yml)
+
 A small nonprofit often has to show a grant funder that it holds certain policies, that the board adopted them, and that they were reviewed on time. The policies sit in folders and no list ties them together. `policyctl` keeps a policy register, checks the policy files against it, and checks the register against a list of policy topics that you copy from your grant terms.
 
 This tool checks files and lists you give it. It does not say what a funder or a law requires, and it does not make a policy program compliant.
